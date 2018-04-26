@@ -1,0 +1,1 @@
+based on [platform.cs] - `[DisallowMultipleComponent]` this prevents additional scripts of the same name.
